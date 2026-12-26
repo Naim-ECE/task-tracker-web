@@ -1,0 +1,16 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+}
+main {
+  width: min(400px, 90%);
+}
+input,
+button {
+  padding: 8px;
+}
+li {
+  margin: 8px 0;
+  cursor: pointer;
+}
